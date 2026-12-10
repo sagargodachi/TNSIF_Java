@@ -37,7 +37,7 @@ public class UsingEncapsulation {
 		System.out.println("Employee id: "+emp.getEmployeeid());
 		System.out.println("Employee Name:"+emp.getName());
 		System.out.println("Employee Salary: "+emp.getSalary());
-		
+	
 		
 	}
 	

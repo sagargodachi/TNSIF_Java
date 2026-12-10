@@ -31,9 +31,18 @@ public class ObjectDemo_FoodItem {
 		item3.price=129.44;
 		item3.category="Beverage";
 		
+		ObjectDemo_FoodItem item4 = new ObjectDemo_FoodItem();
+		
+		item4.name="PannerBriyani";
+		item4.price=450;
+		item4.category="Dinner";
+		
+		
 		item1.displayDetails();
 		item2.displayDetails();
-		item3.displayDetails();		
+		item3.displayDetails();	
+		item4.displayDetails();
+		
 	}
 		
 		
